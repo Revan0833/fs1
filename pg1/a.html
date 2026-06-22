@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChatBot</title>
+
+<style>
+body{
+    text-align:center;
+    margin-top:50px;
+}
+
+#chat-box{
+    width:300px;
+    height:300px;
+    border:1px solid black;
+    margin:auto;
+    padding:10px;
+    overflow-y:auto;
+}
+
+#user-input{
+    width:220px;
+    padding:5px;
+    margin-top:10px;
+}
+
+button{
+    padding:5px 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>ChatBot</h2>
+
+<div id="chat-box"></div>
+
+<input type="text" id="user-input" placeholder="Type your message">
+
+<button onclick="sendMessage()">Send</button>
+
+<script src="p.js"></script>
+
+</body>
+</html>
